@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>AnnualHappyNewYear</title>
+  
+  <link rel="shortcut icon" type="image/x-icon" href="images/kamac-logo.png">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/header.css"><link rel="stylesheet" href="css/components/form.css">
+  <link rel="stylesheet" href="css/components/button.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/pages/index.css">
+</head>
+
+<body>
+  <header class="page-header">
+    <a class="logo" href="" target="_parent">
+      <img src="images/ahny-watermark-logo.png" alt="ahny-watermark-logo" height="40" width="120">
+    </a>
+    <button class="mood-btn" type="button">Turn Dark</button>
+  </header>
+  
+  <main class="main-box">
+    <section class="countdown"></section>
+    
+    <form id="form" accept-charset="utf-8">
+      <p>Type in your first name to unveil the surprise.</p>
+      <input type="text" name="name" id="name" autocomplete="both" placeholder="E.g John" required>
+      <input type="submit" name="submit" id="submit" autocomplete="both" value="Proceed">
+    </form>
+    
+    <section class="welcome">
+      <button class="surprise-btn" type="button"><img src="images/surprise-box.png" alt="surprise-box icon" width="20"></button>
+      <div class="greetings"></div>
+      <audio class="audio" controls>
+        <source src="files/welcome-to-a-new-year.mp3" type="audio/wav">
+        Your browser does not support audio.
+      </audio>
+    </section>
+    
+    <section class="sect card-box">
+      <h1 class="wel-header"></h1>
+      <div class="card"></div>
+    </section>
+    
+    <section class="sect confetti">
+      <div></div>
+    </section>
+    
+    <section class="sect about">
+      <div>
+        <p>AHNY (Annual Happy New Year) is a website celebrating the New Year throughout January with daily greeting slides, inspirational messages, positive advice, and reminders to encourage hope, growth, and meaningful New Year resolutions.</p>
+        <img src="images/ahny-banner.png" alt="ahny-banner" width="100">
+      </div>
+      <div>
+        <img src="images/kaine-marvellous-chukwuka.jpeg" alt="kaine-marvellous-chukwuka" width="100">
+        <p><i>Designed by</i> Kaine Marvellous</p>
+      </div>
+    </section>
+    
+    <section class="link">
+      <div>
+        <p>Share this website link with friends and family and invite them to join the fun</p>
+        <a class="pry-btn" href="https://wa.me/?text=Join the fun, wish loved ones a happy new year. Click the link below 👇  https://ahny.vercel.app" target="_blank">Share on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="page-footer">
+    <p class="copyright"></p>
+  </footer>
+  
+  
+  <script src="js/global.js"></script>
+  <script src="js/components/header.js"></script>
+  <script src="js/components/db.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/pages/index.js"></script>
+</body>
+</html>

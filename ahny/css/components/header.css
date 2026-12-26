@@ -1,0 +1,33 @@
+body {
+  padding-top: 60px;
+}
+
+.page-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 20;
+  height: 60px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  background-color: var(--bg-transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.logo {
+  font-family: var(--medium-sanserif-font);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo>img {
+  height: 40px;
+  width: 100%;
+  object-fit: cover;
+}

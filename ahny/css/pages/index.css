@@ -1,0 +1,165 @@
+.countdown {
+  padding: calc(8vh) calc(12vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 769px) {
+  .countdown {}
+}
+
+.countdown>div {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.countdown>div>img {
+  animation: var(--bounce-animation);
+}
+
+#form {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: calc(8vh) calc(6vw);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.welcome {
+  position: fixed;
+  inset: 0;
+  z-index: 21;
+  width: 100%;
+  padding: calc(8vh) calc(6vw);
+  background-color: var(--gold);
+  text-align: center;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.greetings {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.greetings>h1 {
+  color: var(--secondary);
+}
+
+.audio {
+  display: none;
+}
+
+.card-box {
+  padding: calc(8vh) calc(6vw);
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.card {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--gray-regular);
+  color: var(--dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.card>p {
+  animation: var(--zoom-in-animation);
+}
+
+.sect {
+  padding: calc(8vh) 20px;
+  display: none;
+}
+
+.confetti {
+  height: 100px;
+  padding: 20px;
+}
+.confetti>div {
+  height: 100%;
+  width: 100%;
+  border-radius: 12px;
+  background: url(/images/confetti.gif);
+  background-position: center;
+}
+
+.about {
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media screen and (min-width: 769px) {
+  .about {
+    flex-direction: row;
+    flex: 1 1;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+}
+
+.about>div {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about>div>img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.about>div:last-of-type {
+  flex-direction: row;
+  align-items: center;
+}
+
+.about>div:last-of-type>img {
+  max-width: 100px;
+  border-radius: 100px;
+}
+
+.link {
+  padding: 0 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.link>div {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--gray-regular);
+  color: var(--dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.link .pry-btn {
+  animation: var(--notify-animation);
+}
